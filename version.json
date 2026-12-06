@@ -33,10 +33,10 @@
         },
         "com.aimzcode.sc.prayerdisplay.premium": {
             "name": "Success Call Display Premium",
-            "versionName": "1.0.15",
-            "versionCode": 38,
-            "apkUrl": "https://github.com/successcall/sc-display-premium/releases/download/scmdp-v1.0.15-b38/success-call-display-premium-1.0.15-android5.0-to-16.apk",
-            "sha256": "11ae9b51d7ebe8e320b1009f073869ec9edf807b4012d26459f9ce201598417d",
+            "versionName": "1.0.16",
+            "versionCode": 39,
+            "apkUrl": "https://github.com/successcall/sc-display-premium/releases/download/scmdp-v1.0.16-b39/success-call-display-premium-1.0.16-android5.0-to-16.apk",
+            "sha256": "713ff5317509ec22231a0634df20f63c62dd2aafb15aec175b97fa0cada4aa18",
             "latestApkUrl": "https://github.com/successcall/sc-display-premium/releases/download/scmdp-latest/success-call-display-premium.apk"
         }
     }
