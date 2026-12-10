@@ -13,8 +13,8 @@
         },
         "dev.aimzcode.successcall": {
             "name": "Success Call Masjid",
-            "versionName": "1.6.6",
-            "versionCode": 96
+            "versionName": "1.6.12",
+            "versionCode": 102
         },
         "lk.aimzcode.masjiddisplay": {
             "name": "Masjid Prayer Display",
@@ -33,10 +33,10 @@
         },
         "com.aimzcode.sc.prayerdisplay.premium": {
             "name": "Success Call Display Premium",
-            "versionName": "1.0.17",
-            "versionCode": 40,
-            "apkUrl": "https://github.com/successcall/sc-display-premium/releases/download/scmdp-v1.0.17-b40/success-call-display-premium-1.0.17-android5.0-to-16.apk",
-            "sha256": "f4475262e492a73ad9e00a19b9fa99035cdf22dc8058db789ebe29d8e9c8e488",
+            "versionName": "1.0.18",
+            "versionCode": 41,
+            "apkUrl": "https://github.com/successcall/sc-display-premium/releases/download/scmdp-v1.0.18-b41/success-call-display-premium-1.0.18-android5.0-to-16.apk",
+            "sha256": "0bb1878af580d38c4c76f010a86ccb9b3bea315d7275d64a18b2aec7490b2086",
             "latestApkUrl": "https://github.com/successcall/sc-display-premium/releases/download/scmdp-latest/success-call-display-premium.apk"
         }
     }
