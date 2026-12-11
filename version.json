@@ -25,10 +25,10 @@
         },
         "com.aimzcode.successcalldisplay": {
             "name": "Success Call Display",
-            "versionName": "1.3.29",
-            "versionCode": 50,
-            "apkUrl": "https://github.com/successcall/successcall.github.io/releases/download/scd-v1.3.29-b50/success-call-display-1.3.29-android5.0-to-16.apk",
-            "sha256": "cf9dd55e6cb19872c73347425033ffbd6e9ec1db1e3cb24dfb8bfab394914d66",
+            "versionName": "1.3.30",
+            "versionCode": 51,
+            "apkUrl": "https://github.com/successcall/successcall.github.io/releases/download/scd-v1.3.30-b51/success-call-display-1.3.30-android5.0-to-16.apk",
+            "sha256": "cd2193624a94f92e0313e51908063af20c0a20052e5f7da74e2f74f9269a3fb0",
             "latestApkUrl": "https://github.com/successcall/successcall.github.io/releases/download/scd-latest/success-call-display.apk"
         },
         "com.aimzcode.sc.prayerdisplay.premium": {
