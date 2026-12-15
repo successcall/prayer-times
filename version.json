@@ -18,10 +18,10 @@
         },
         "lk.aimzcode.masjiddisplay": {
             "name": "Masjid Prayer Display",
-            "versionName": "1.0.53",
-            "versionCode": 53,
-            "apkUrl": "https://github.com/musabibnusiraj/rawmax-md-releases/releases/download/masjid-display-v1.0.53-b53/masjid-prayer-display.apk",
-            "sha256": "91016f11f36efd52dab476631ae9b81fa13c686ccc072f38798bbc21d363bcc8"
+            "versionName": "1.0.54",
+            "versionCode": 54,
+            "apkUrl": "https://github.com/musabibnusiraj/rawmax-md-releases/releases/download/masjid-display-v1.0.54-b54/masjid-prayer-display.apk",
+            "sha256": "1f862bcc0d84958f88c39466a7537eec8f009149e1452459407e367788991594"
         },
         "com.aimzcode.successcalldisplay": {
             "name": "Success Call Display",
