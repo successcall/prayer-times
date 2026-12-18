@@ -1,6 +1,6 @@
 {
- "version": "202612180613",
- "lastUpdated": "2026-12-18T06:13:00.000000Z",
+ "version": "202612181541",
+ "lastUpdated": "2026-12-18T15:41:52.260388Z",
  "masjids": [
   {"s":"im","i":"7.209456,81.723827","la":7.2094559,"lo":81.7238268,"n":"10/a Mohideen Jummah mosque","a":"Wangamam, Eragama","z":"Zone8","d":"Ampara","j":1,"g":"ChIJ2crCOdUR5ToRHJngD6msfa0"},
   {"s":"im","i":"7.200615,81.718712","la":7.2006148,"lo":81.718712,"n":"11A Village Jummah Mosque","z":"Zone8","d":"Ampara","j":1,"g":"ChIJeaceMu8R5ToR7Z7fJhGZJCc"},
@@ -728,7 +728,6 @@
   {"s":"im","i":"6.897210,81.211014","la":6.8972099,"lo":81.2110138,"n":"Masjidul Aqsha Jumma Mosque","a":"Ratnapura Alupotha Rd","z":"Zone10","d":"Monaragala","j":1,"g":"ChIJf3Km2BNd5DoRZ56_015jEMc"},
   {"s":"im","i":"8.419135,81.100190","la":8.4191348,"lo":81.1001901,"n":"Masjidul Aqsha Mosque","a":"Kinniya","z":"Zone9","d":"Trincomalee","g":"ChIJp_zLVwCf-zoRyJM04PzOh6A"},
   {"s":"im","i":"8.001915,79.842457","la":8.0019151,"lo":79.842457,"n":"Masjidul Arafa","a":"Main Street, Arafanagar, Puttalam","z":"Zone4","d":"Puttalam","g":"ChIJF_zmG6I9_ToRsD9MGOiU2gI"},
-  {"s":"im","i":"8.040791,79.839386","la":8.0407913,"lo":79.839386,"n":"MASJIDUL ARAFA","a":"Puttalam","z":"Zone4","d":"Puttalam","g":"ChIJKXY2GPUX_ToR9zQrzry_nVM"},
   {"s":"im","i":"6.994755,79.921629","la":6.9947547,"lo":79.9216287,"n":"Masjidul Ayesha Jummah Masjid","a":"224, Wattala","z":"Zone1","d":"Gampaha","j":1,"g":"ChIJ49Nc0QL44joRJg8Aop90Zno"},
   {"s":"im","i":"7.322025,80.616537","la":7.3220249,"lo":80.6165368,"n":"Masjidul Azham Jumma Mosque مسجد(Inigala)","a":"305 Kondadeniya Rd, Katugastota 2000","z":"Zone7","d":"Kandy","j":1,"g":"ChIJAY0pjBNo4zoR_tfV9eBE89Y"},
   {"s":"im","i":"6.742372,79.909710","la":6.7423724,"lo":79.90971,"n":"Masjidul Badhr Werawatta Masjidh","a":"Panadura","z":"Zone1","d":"Kalutara","g":"ChIJ47qkQfBF4joRZ1OZ-0JgGZU"},
@@ -1699,7 +1698,6 @@
   {"s":"ov","i":"25c50d5f-8eed-4f1c-b461-57c5857cda83","la":6.9542914,"lo":80.0183047,"n":"Malwana mosque","a":"Malwana","z":"Zone1","d":"Gampaha","j":1},
   {"s":"ov","i":"27066a93-a78b-4d56-8456-91853bab85d6","la":7.3840566,"lo":80.6148144,"n":"Masjidul Hudha","a":"Malwanahinna, Akurana","z":"Zone7","d":"Kandy","j":1,"g":"ChIJOV1KwiBD4zoRwRtFN7nBtbY"},
   {"s":"ov","i":"27150670-eadf-4d87-a1e5-825521b339ec","la":7.7689793,"lo":81.6142294,"n":"Masjith Noorussalam, Eravur காட்டுப்பள்ளி வாயல், ஏறாவூர்","a":"Kattuppalli Road, Eravur 03, Eravur 5","z":"Zone8","d":"Batticaloa"},
-  {"s":"ov","i":"27eccc52-fac3-4c14-a93b-f83fc228d318","la":7.3413432,"lo":81.8598,"n":"Firthows Jummah Mosque - Nintavur","a":"beach road, Nintavur","z":"Zone8","d":"Ampara"},
   {"s":"ov","i":"31cde696-2a80-4f76-88dc-05d27902b244","la":7.3506997,"lo":81.855977,"n":"iswaa Jummah Masjith","a":"Moulana road, Nintavur","z":"Zone8","d":"Ampara","j":1,"g":"ChIJZfIeVNwV5ToR62_0wdYI10U"},
   {"s":"ov","i":"32fe1903-9c18-431a-8ba5-f68eb4054039","la":6.94678,"lo":79.87072,"n":"Rahumaniya Jumma Masjid","a":"196/198, Colombo","z":"Zone1","d":"Colombo"},
   {"s":"ov","i":"3573eb84-4ef9-4724-befd-a1bf3011f5ed","la":7.05411,"lo":80.52939,"n":"Mohideen Jumma Masjid Nawalapitiya","a":"ِAmbagamuwa Road, Nawalapitiya North","z":"Zone7","d":"Kandy"},
