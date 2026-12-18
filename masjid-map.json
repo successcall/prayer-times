@@ -1,6 +1,6 @@
 {
- "version": "202611050212",
- "lastUpdated": "2026-11-05T02:12:00.000000Z",
+ "version": "202612180613",
+ "lastUpdated": "2026-12-18T06:13:00.000000Z",
  "masjids": [
   {"s":"im","i":"7.209456,81.723827","la":7.2094559,"lo":81.7238268,"n":"10/a Mohideen Jummah mosque","a":"Wangamam, Eragama","z":"Zone8","d":"Ampara","j":1,"g":"ChIJ2crCOdUR5ToRHJngD6msfa0"},
   {"s":"im","i":"7.200615,81.718712","la":7.2006148,"lo":81.718712,"n":"11A Village Jummah Mosque","z":"Zone8","d":"Ampara","j":1,"g":"ChIJeaceMu8R5ToR7Z7fJhGZJCc"},
@@ -895,7 +895,7 @@
   {"s":"im","i":"7.357208,81.799155","la":7.3572082,"lo":81.7991554,"n":"Masjithul jabal","a":"Sammanthurai","z":"Zone8","d":"Ampara","g":"ChIJPTny-SYV5ToR-4pBl__SUeo"},
   {"s":"im","i":"7.418854,81.810239","la":7.4188536,"lo":81.8102389,"n":"Masjithul Jamiyil Falah (மஸ்ஜிதுல் ஜாமிஇல் பலாஹ்)","a":"Central North Road, Natpiddimunai. - 03, Kalmunai","z":"Zone8","d":"Ampara","g":"ChIJWY19CK8_5ToR1QPiZ8LoiBQ"},
   {"s":"im","i":"8.433449,81.265278","la":8.4334491,"lo":81.265278,"n":"Masjithul Kathiriya","a":"Mutur","z":"Zone9","d":"Trincomalee","g":"ChIJydZZinun-zoRl7g97pzoWC4"},
-  {"s":"im","i":"7.360909,81.806389","la":7.3609092,"lo":81.8063894,"n":"MASJITHUL MAFASA","a":"Unnamed Road, Sammanthurai","z":"Zone8","d":"Ampara","g":"ChIJH_GrmToV5ToRhUJwjGYT5R4"},
+  {"s":"im","i":"7.360909,81.806389","la":7.3609092,"lo":81.8063894,"n":"MASJITHUL MAFASA مسجد المفازة","a":"Sammanthurai","z":"Zone8","d":"Ampara","g":"ChIJH_GrmToV5ToRhUJwjGYT5R4"},
   {"s":"im","i":"7.436781,81.815616","la":7.4367813,"lo":81.8156156,"n":"Masjithul Manar","a":"Maruthamunai","z":"Zone8","d":"Ampara","g":"ChIJwwSJP9o-5ToR1sx1kFwjMQU"},
   {"s":"im","i":"8.504685,81.155473","la":8.5046847,"lo":81.1554731,"n":"Masjithul Msuoothiyya Masjid","a":"Kinniya","z":"Zone9","d":"Trincomalee","g":"ChIJ6c2sJACZ-zoRiNcdylDazfA"},
   {"s":"im","i":"7.214467,81.726262","la":7.2144673,"lo":81.7262622,"n":"Masjithul Muhmineen","a":"Eragama","z":"Zone8","d":"Ampara","g":"ChIJt3lDVAAR5ToRNrMnc0kVmMU"},
