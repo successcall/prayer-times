@@ -1,4 +1,18 @@
 {
-  "version": "20261214",
-  "apps": {}
+  "version": "20261219",
+  "lastUpdated": "2026-12-19T10:36:30Z",
+  "prayerTimes": [
+    {
+      "file": "data.json",
+      "name": "India 2026-2027 (Karachi 18 degrees)",
+      "version": "20261214"
+    }
+  ],
+  "apps": {
+    "lk.aimzcode.masjiddisplay.india": {
+      "name": "India Masjid Prayer Display",
+      "versionName": "1.0.54",
+      "versionCode": 54
+    }
+  }
 }
